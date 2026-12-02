@@ -4,7 +4,7 @@
 
 # Gustavo Rodrigues
 
-**AI Builder · Governança de IA** · Brasília, Brasil
+**ServiceNow · IA aplicada · Governança de IA** · Brasília, Brasil
 
 Construo com IA e me importo com o que acontece depois da demo: testes que barram saída ruim, controles de segurança, logs que alguém consegue auditar e limites claros do que o sistema pode fazer. Meu padrão: o LLM decide o que precisa mudar, código determinístico aplica a mudança e testes automatizados decidem se vai para produção. Governança (ISO/IEC 27001, LGPD, ISO/IEC 42001) é como torno isso confiável.
 

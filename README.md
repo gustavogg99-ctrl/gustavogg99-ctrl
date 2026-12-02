@@ -4,7 +4,7 @@
 
 # Gustavo Rodrigues
 
-**AI Builder · AI Governance** · Brasília, Brazil
+**ServiceNow · Applied AI · AI Governance** · Brasília, Brazil
 
 I build with AI and care about what happens after the demo: tests that block bad output, security controls, logs someone can audit, and clear limits on what the system may do. My pattern: the LLM decides what needs to change, deterministic code applies the change, and automated tests decide whether it ships. Governance (ISO/IEC 27001, LGPD, ISO/IEC 42001) is how I make that trustworthy.
 
